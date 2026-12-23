@@ -1,0 +1,19 @@
+{
+  "name": "mgweb",
+  "short_name": "mgweb",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#08090A",
+  "icons": [
+    {
+      "src": "./android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
